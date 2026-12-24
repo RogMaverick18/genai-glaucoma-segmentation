@@ -1,0 +1,28 @@
+Model,Approach,OD Dice,OC Dice,Mean Dice,OD IoU,OC IoU,Mean IoU
+SA-UNet,MCML + Pix2Pix,0.9595,0.8901,0.9248,0.9229,0.8067,0.8648
+TransUNet,MCML + Pix2Pix,0.9596,0.8894,0.9245,0.9231,0.8054,0.86425
+Attention U-Net,MCML + Pix2Pix,0.9589,0.8899,0.9244,0.9218,0.8061,0.86395
+VM-UNet,MCML + Pix2Pix,0.9546,0.8802,0.9174,0.9139,0.7907,0.8523
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+SA-UNet,Baseline,0.9681,0.8781,0.9231,,,0.8605
+TransUNet,Baseline,0.9411,0.8079,0.8745,,,0.7833
+VM-UNet,Baseline,0.9763,0.8965,0.9364,,,0.8831
+Attention U-Net,Baseline,0.9701,0.8852,0.9276,,,0.868
+SA-UNet,TS-GAN,0.9721,0.8958,0.934,,,0.8785
+TransUNet, TS-GAN,0.9461,0.8469,0.8965,,,0.8161
+VM-UNet,TS-GAN,0.9779,0.9019,0.9399,,,0.889
+Attention U-Net,TS-GAN,0.969,0.8876,0.9283,,,0.8689
+SA-UNet,Stable Diffusion,0.9709,0.8882,0.9296,,,0.8712
+TransUNet,Stable Diffusion,0.9661,0.8717,0.9189,,,0.8534
+VM-UNet,Stable Diffusion,0.9776,0.8969,0.9372,,,0.8846
+Attention U-Net,Stable Diffusion,0.9702,0.8879,0.9291,,,0.8703
+,,,,,,,
+,,,,,,,
+,,,,,,,
+SA-UNet,REFUGE-only baseline,0.9575,0.8875,0.9225,0.919,0.7996,0.8593
+TransUNet,REFUGE-only baseline,0.9599,0.8836,0.9218,0.923,0.7932,0.8581
+Attention U-Net,REFUGE-only baseline,0.9599,0.8859,0.9229,0.9231,0.7968,0.8599
+VM-UNet,REFUGE-only baseline,0.9485,0.8707,0.9096,0.9024,0.7728,0.8376

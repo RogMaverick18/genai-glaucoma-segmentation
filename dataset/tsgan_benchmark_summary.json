@@ -1,0 +1,17 @@
+{
+    "architecture": "TS-GAN Rim Learning Framework",
+    "paper_citation": "Computers in Biology and Medicine, Elsevier 2025/2026",
+    "dataset": "REFUGE",
+    "test_n": 400,
+    "reconstruction_l1": 0.1411152709262823,
+    "synthesis_psnr_db": 16.01784175772673,
+    "synthesis_optic_disc_psnr_db": 15.86985146145615,
+    "synthesis_ssim": 0.6920372980655186,
+    "rim_classification_acc": 0.725,
+    "balanced_accuracy": 0.8102564056640369,
+    "auc_roc": 0.9097435897435897,
+    "sensitivity": 0.8999999910000002,
+    "specificity": 0.7205128203280736,
+    "precision": 0.07627118637604137,
+    "f1_score": 0.14062498537597792
+}

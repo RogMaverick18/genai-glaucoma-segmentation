@@ -1,0 +1,37 @@
+Model,Approach,OD Dice,OC Dice,Mean Dice,OD IoU,OC IoU,Mean IoU
+MobileNetV2,REFUGE-Only (600 images),0.939,0.8337,0.8863,0.8862,0.7221,0.8041
+MobileNetV2,REFUGE-Only (100 images),0.9697,0.8719,0.9208,0.9412,0.7728,0.857
+MobileNetV2,"Pix2Pix (trained on 600 images, 600 Real + 600 Synthetic)",0.9566,0.8853,0.9209,0.9168,0.7942,0.8555
+MobileNetV2,"Pix2Pix (trained on 100 images, 100 Real + 1100 Synthetic)",0.9146,0.8417,0.8781,0.846,0.7315,0.7888
+MobileNetV2,"Stable Diffusion (trained on 600 images, 600 Real + 600 Synthetic)",0.9768,0.8992,0.938,0.9546,0.8169,0.8858
+MobileNetV2,"Stable Diffusion (trained on 100 images, 600 Real + 600 Synthetic)",0.9735,0.9001,0.9368,0.9484,0.8184,0.8834
+MobileNetV2,"Stable Diffusion (trained on 100 images, 100 Real + 1100 Synthetic)",0.9641,0.8617,0.9129,0.9307,0.7571,0.8439
+,,,,,,,
+SA-UNet,REFUGE-Only (600 images),0.9575,0.8875,0.9225,0.919,0.7996,0.8593
+SA-UNet,"Pix2Pix (trained on 600 images, 600 Real + 600 Synthetic)",0.9595,0.8901,0.9248,0.9229,0.8067,0.8648
+SA-UNet,"Pix2Pix (trained on 100 images, 100 Real + 1100 Synthetic)",0.9249,0.8371,0.881,0.8634,0.7247,0.794
+SA-UNet,TS-GAN (600 Real + 600 Synthetic),0.9721,0.8958,0.934,,,0.8785
+SA-UNet,"Stable Diffusion (trained on 600 images, 600 Real + 600 Synthetic)",0.9709,0.8882,0.9295,,,0.8712
+,,,,,,,
+TransUNet,REFUGE-Only (600 images),0.9411,0.8079,0.8745,,,0.7833
+TransUNet,"Pix2Pix (trained on 600 images, 600 Real + 600 Synthetic)",0.9596,0.8894,0.9245,0.9231,0.8054,0.8642
+TransUNet,TS-GAN (600 Real + 600 Synthetic),0.9461,0.8469,0.8965,,,0.8161
+TransUNet,"Stable Diffusion (trained on 600 images, 600 Real + 600 Synthetic)",0.9661,0.8717,0.9189,,,0.8534
+,,,,,,,
+Attention U-Net,REFUGE-Only (600 images),0.9599,0.8859,0.9229,0.9231,0.7968,0.8599
+Attention U-Net,"Pix2Pix (trained on 600 images, 600 Real + 600 Synthetic)",0.9589,0.8899,0.9244,0.9218,0.8061,0.8639
+Attention U-Net,TS-GAN (600 Real + 600 Synthetic),0.969,0.8876,0.9283,,,0.8689
+Attention U-Net,"Stable Diffusion (trained on 600 images, 600 Real + 600 Synthetic)",0.9702,0.8879,0.929,,,0.8703
+,,,,,,,
+VM-UNet,REFUGE-Only (600 images),0.9485,0.8707,0.9096,0.9024,0.7728,0.8376
+VM-UNet,"Pix2Pix (trained on 600 images, 600 Real + 600 Synthetic)",0.9546,0.8802,0.9174,0.9139,0.7907,0.8523
+VM-UNet,TS-GAN (600 Real + 600 Synthetic),0.9779,0.9019,0.9399,,,0.889
+VM-UNet,"Stable Diffusion (trained on 600 images, 600 Real + 600 Synthetic)",0.9776,0.8969,0.9373,,,0.8846
+,,,,,,,
+U-Net,REFUGE-Only (600 images),0.9555,0.8872,0.9214,0.9147,0.8017,0.8582
+U-Net,"Pix2Pix (trained on 600 images, 600 Real + 600 Synthetic)",0.9581,0.8864,0.9223,0.9203,0.8008,0.8605
+U-Net,"Stable Diffusion (trained on 600 images, 600 Real + 600 Synthetic)",0.9607,0.8957,0.9282,0.9244,0.8111,0.8678
+,,,,,,,
+RMDSCNet,REFUGE-Only (600 images),0.948,0.8661,0.907,0.9024,0.7699,0.8361
+RMDSCNet,"Pix2Pix (trained on 600 images, 600 Real + 600 Synthetic)",0.9538,0.8737,0.9138,0.9126,0.7818,0.8472
+RMDSCNet,"Stable Diffusion (trained on 600 images, 600 Real + 600 Synthetic)",0.9741,0.8948,0.9345,0.9495,0.8096,0.8796
